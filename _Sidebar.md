@@ -33,6 +33,7 @@
 **技术参考**
 
 - [架构](https://github.com/Makiras/paseo-notify-ts/wiki/Architecture)
+- [飞书卡片扩展方案（规划）](https://github.com/Makiras/paseo-notify-ts/wiki/Feishu-cards-design)
 - [存储与可靠性](https://github.com/Makiras/paseo-notify-ts/wiki/Storage-and-reliability)
 - [配置参考](https://github.com/Makiras/paseo-notify-ts/wiki/Configuration-reference)
 - [Webhook 协议](https://github.com/Makiras/paseo-notify-ts/wiki/Webhook-protocol)

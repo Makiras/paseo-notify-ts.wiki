@@ -36,6 +36,7 @@ Paseo Notifier 将任务结果发送到指定群组或通知服务，并为临�
 | 页面                                         | 内容                                          |
 | -------------------------------------------- | --------------------------------------------- |
 | [架构](https://github.com/Makiras/paseo-notify-ts/wiki/Architecture)                      | 客户端、宿主回调、路由、恢复与投递的职责      |
+| [飞书卡片扩展方案](https://github.com/Makiras/paseo-notify-ts/wiki/Feishu-cards-design)   | 后续规划：内置卡片、飞书模板与交互边界        |
 | [存储与可靠性](https://github.com/Makiras/paseo-notify-ts/wiki/Storage-and-reliability)   | 状态文件、预算、去重、重启与不确定回执        |
 | [配置参考](https://github.com/Makiras/paseo-notify-ts/wiki/Configuration-reference)       | 字段、默认值、范围和绑定结构                  |
 | [Webhook 协议](https://github.com/Makiras/paseo-notify-ts/wiki/Webhook-protocol)          | JSON、签名、请求头、回执与幂等处理            |
