@@ -9,6 +9,7 @@
 - [设置与凭据](https://github.com/Makiras/paseo-notify-ts/wiki/Settings-and-credentials)
 - [通知去向与继承](https://github.com/Makiras/paseo-notify-ts/wiki/Notification-routing)
 - [定时任务](https://github.com/Makiras/paseo-notify-ts/wiki/Scheduled-tasks)
+- [会话清理与删除](https://github.com/Makiras/paseo-notify-ts/wiki/Session-cleanup)
 - [通知事件与内容](https://github.com/Makiras/paseo-notify-ts/wiki/Notifications)
 - [消息模板与 Pattern](https://github.com/Makiras/paseo-notify-ts/wiki/Message-templates)
 - [自动恢复](https://github.com/Makiras/paseo-notify-ts/wiki/Automatic-recovery)

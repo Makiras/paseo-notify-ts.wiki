@@ -43,3 +43,5 @@ Host 默认发到「我的手机」，项目工作区明确选择「开发群」
 改变选择只影响之后入队的通知，已入队记录保留原渠道。修改接收地址可能取消使用旧凭据的待投递记录，避免旧通知自动发到新群。手动重投失败记录前，先确认接收目标。
 
 相关：[定时任务](https://github.com/Makiras/paseo-notify-ts/wiki/Scheduled-tasks) · [通知事件与内容](https://github.com/Makiras/paseo-notify-ts/wiki/Notifications) · [运行状态与排错](https://github.com/Makiras/paseo-notify-ts/wiki/Activity-and-troubleshooting)
+
+会话通知面板底部另有红色删除按钮，需二次确认；详见[会话清理与删除](https://github.com/Makiras/paseo-notify-ts/wiki/Session-cleanup)。
