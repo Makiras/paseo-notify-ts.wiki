@@ -13,6 +13,7 @@
 - [通知事件与内容](https://github.com/Makiras/paseo-notify-ts/wiki/Notifications)
 - [消息模板与 Pattern](https://github.com/Makiras/paseo-notify-ts/wiki/Message-templates)
 - [自动恢复](https://github.com/Makiras/paseo-notify-ts/wiki/Automatic-recovery)
+- [OpenCode cyber 拒绝保护](https://github.com/Makiras/paseo-notify-ts/wiki/OpenCode-cyber-guard)
 - [AI 复核](https://github.com/Makiras/paseo-notify-ts/wiki/AI-review)
 - [跨 Host 导入导出](https://github.com/Makiras/paseo-notify-ts/wiki/Configuration-transfer)
 - [版本与更新检查](https://github.com/Makiras/paseo-notify-ts/wiki/Updates-and-releases)
